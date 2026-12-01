@@ -5,5 +5,5 @@
   "description": "Bounded image metadata adapter for the documentation build",
   "main": "index.cjs",
   "exports": {".": "./index.cjs", "./fromFile": "./from-file.cjs"},
-  "dependencies": {"probe-image-size": "7.4.0"}
+  "dependencies": {"probe-image-size": "7.5.0"}
 }
